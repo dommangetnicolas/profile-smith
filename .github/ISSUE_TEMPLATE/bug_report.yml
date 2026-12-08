@@ -1,0 +1,32 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Click **Copy** above the log panel and paste it here. Remove any paths or names you'd rather not share.
+      render: text
+  - type: input
+    id: app-version
+    attributes:
+      label: ProfileSmith version
+      placeholder: "1.0.0"
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "15.1"
+  - type: input
+    id: edge-version
+    attributes:
+      label: Microsoft Edge version and channel (edge://version)
+      placeholder: "131.0.2903.70, Stable"
